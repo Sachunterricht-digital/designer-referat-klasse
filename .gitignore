@@ -1,0 +1,4 @@
+bilder/
+vendor/
+*.backup-*
+*.bak
